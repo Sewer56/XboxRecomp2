@@ -21,4 +21,4 @@ endian-writer-derive = "0.2.0"
 workspace = true
 
 [dev-dependencies]
-rstest = "0.28.0"
+rstest = "0.29.1"

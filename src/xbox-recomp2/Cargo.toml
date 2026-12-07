@@ -28,7 +28,7 @@ optional = "0.5"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 [dev-dependencies]
 criterion = "0.8.2"
-rstest = "0.28.0"
+rstest = "0.29.1"
 
 # Benchmark Stuff
 [[bench]]
